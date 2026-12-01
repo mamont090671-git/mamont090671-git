@@ -42,11 +42,12 @@
 
 <div align="center">
   <img height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mamont090671-git&theme=github_dark" />
+  &nbsp;&nbsp;&nbsp;
   <img height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mamont090671-git&theme=github_dark" />
 </div>
 
 ---
 
 <div align="center">
-  <sub>Собрано с real данных из GitHub API · 2025</sub>
+  <sub>Собрано на основе реальных данных GitHub API · 2026</sub>
 </div>
