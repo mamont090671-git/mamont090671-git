@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mamont090671-git&show_icons=true&theme=transparent&hide_border=true&bg_color=0000&text_color=ffffff&icon_color=ffffff&title_color=ffffff" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mamont090671-git&theme=github_dark" width="100%" />
 
 </div>
 
@@ -41,8 +41,8 @@
 ### Статистика
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs?username=mamont090671-git&langs_count=8&layout=compact&theme=transparent&hide_border=true&bg_color=0000&text_color=ffffff&title_color=ffffff&icon_color=ffffff" />
-  <img height="165em" src="https://github-readme-streak-stats.herokuapp.com/?user=mamont090671-git&theme=transparent&hide_border=true&bg_color=0000&fire=F28C4F&currStreakNum=F28C4F&sideNums=ffffff" />
+  <img height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mamont090671-git&theme=github_dark" />
+  <img height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mamont090671-git&theme=github_dark" />
 </div>
 
 ---
