@@ -48,6 +48,6 @@
 
 ---
 
-<div align="center">
+<p align="center">
   <sub>Собрано на основе реальных данных GitHub API · 2026</sub>
-</div>
+</p>
